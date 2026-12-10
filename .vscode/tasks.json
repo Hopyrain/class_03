@@ -1,0 +1,28 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "CMake: 配置 class_03",
+            "type": "shell",
+            "command": "cmake -S . -B build",
+            "options": { "cwd": "${workspaceFolder}" },
+            "problemMatcher": []
+        },
+        {
+            "label": "CMake: 构建 class_03",
+            "type": "shell",
+            "command": "cmake --build build -j",
+            "options": { "cwd": "${workspaceFolder}" },
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "运行 class_03",
+            "type": "shell",
+            "command": "./class_03",
+            "options": { "cwd": "${workspaceFolder}/build" },
+            "dependsOn": "CMake: 构建 class_03",
+            "problemMatcher": []
+        }
+    ]
+}

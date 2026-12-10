@@ -1,13 +1,12 @@
-# 构建产物，不要提交
+# 构建目录与可执行文件
 build/
-cmake-build-*/
-
-# IDE 配置
-.idea/
-.vscode/
-
-# 编译中间文件（若在源码目录内生成）
 *.o
 *.obj
 *.exe
-*.pdb
+class_03
+
+# IDE 配置（.vscode 保留，便于在其它机器直接调试）
+.idea/
+
+# 压缩包
+*.zip
