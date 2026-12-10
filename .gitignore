@@ -1,0 +1,13 @@
+# 构建产物，不要提交
+build/
+cmake-build-*/
+
+# IDE 配置
+.idea/
+.vscode/
+
+# 编译中间文件（若在源码目录内生成）
+*.o
+*.obj
+*.exe
+*.pdb
